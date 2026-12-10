@@ -1,0 +1,13 @@
+{
+  "name": "floating-island-multiplayer-game",
+  "version": "1.0.0",
+  "description": "3D 水上浮島可愛公仔多人遊戲伺服器（Express + Socket.io 純記憶體）",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
+  }
+}
